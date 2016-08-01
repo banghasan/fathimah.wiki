@@ -1,0 +1,1 @@
+Fathimah adalah sebuah bot maya di dunia telegram.
