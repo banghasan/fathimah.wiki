@@ -14,6 +14,8 @@ Diantaranya :
 
 Kali ini di open baik source code maupun API nya.
 
+Dimaintenance oleh: [@hasanudinhs](https://telegram.me/fathimahbot)
+
 ---
 
 - API poin: `http://api.fathimah.ga`
