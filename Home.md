@@ -14,7 +14,7 @@ Diantaranya :
 
 Kali ini di open baik source code maupun API nya.
 
-Dimaintenance oleh: [@hasanudinhs](https://telegram.me/fathimahbot)
+Dimaintenance oleh: [@hasanudinhs](https://telegram.me/hasanudinhs)
 
 ---
 
