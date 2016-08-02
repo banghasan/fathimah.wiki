@@ -1,4 +1,4 @@
-## Quran Search Engine API
+## Quran Search Engine (QSE) API
 
 Beberapa fitur yang sedang dikembangkan : 
 
