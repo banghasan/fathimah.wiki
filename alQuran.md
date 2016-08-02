@@ -9,3 +9,6 @@ Beberapa fitur yang sedang dikembangkan :
 * Pencarian Terjemahan
 * Pencarian Per Kata
 * Catatan Kaki Depag
+---
+
+_Ada yang kurang?_ Ditunggu saran dan masukannya yak.
