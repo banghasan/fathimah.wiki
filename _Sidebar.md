@@ -1,7 +1,7 @@
 **Daftar Isi**
 
-* Home
-* AlQuran
+* [Home](https://github.com/banghasan/fathimah/wiki)
+* [AlQuran](https://github.com/banghasan/fathimah/wiki/al-Quran)
 * AlHadits
 * Sholat
 * HalalMUI
