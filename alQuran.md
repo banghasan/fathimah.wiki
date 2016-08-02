@@ -2,7 +2,7 @@
 
 Beberapa fitur yang sedang dikembangkan : 
 
-* Daftar dan Info Surat
+* [Daftar dan Info Surat](https://github.com/banghasan/fathimah/wiki/QSE---Surat)
 * Multi bahasa (Transliterasi dan Terjemahan)
 * Tampilkan Ayat
 * Arti Per Kata
